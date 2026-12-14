@@ -24,7 +24,7 @@ submissions, but we will not respond to them and will not pay rewards.
 Only the delta between this fork and its upstream base is in scope. Use the
 fork-to-upstream mapping in the canonical program to identify the exact pair.
 For the current XION mainnet release, compare
-`burnt-labs/wasmd@v0.61.14-xion.3` with `CosmWasm/wasmd@v0.61.14`; the
+`burnt-labs/wasmd@v0.70.6-xion.1` with `CosmWasm/wasmd@v0.70.6`; the
 `-xion.N` suffix identifies the fork portion and is removed to identify the
 upstream base. A finding that reproduces on the unmodified upstream base
 belongs to CosmWasm and is not eligible under this program, regardless of its
