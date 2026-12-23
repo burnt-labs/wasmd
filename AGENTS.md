@@ -78,3 +78,13 @@ The entire wasm module lives under `x/wasm/` following Cosmos SDK module convent
 - **Determinism**: All state-machine code must be deterministic. No floating point, no maps with non-deterministic iteration, no system time.
 - **Protobuf types**: Generated `.pb.go` files live alongside hand-written code in `x/wasm/types/`. Regenerate with `make proto-gen` (Docker required).
 - **Build tags**: Tests use `-tags='ledger test_ledger_mock'`. The `VERSION` env var is set during test runs.
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+
+- Use `@organization/team-slug` references in `.github/CODEOWNERS`; do not include parent-team paths such as `@burnt-labs/burnt-engineering/burnt-protocol`.
+
+- Tribunal's data for this repository (review guidance, memory notes and feedback records) is kept at https://github.com/burnt-labs/wasmd/tree/tribunal/data; what is kept and who can read it: https://github.com/burnt-labs/tribunal/blob/main/docs/data-policy.md. It is private: ask a Tribunal maintainer for read access.
+
+<!-- tribunal:learned-rules:end -->
