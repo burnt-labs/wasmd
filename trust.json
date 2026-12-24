@@ -1,7 +1,9 @@
 {
   "files": {
+    "memory/INDEX.md": "9decb1585dc4b53ba6704cfe1bd40fc8f809aaa74ab5c5cf26653a83abc70012",
+    "memory/notes/codeowners-team-handle-format.md": "40a10cb4b468179accbba648c66fd040068f7831919a4e17df21c1bd5e56cfb3",
     "stats.json": "62f4883ee76372587702a5396a71c7f5755c1c1d803d931d2f12aff896681cdb"
   },
-  "sealed": "7400556bd52dc27372d7ebec9d9cc1db14a93d4e",
+  "sealed": "46c7dd64291562313f2925ebc85aa74cd7068933",
   "version": 1
 }
